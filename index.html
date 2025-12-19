@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>數學老師的測試頁面</title>
+    <style>
+        /* 這裡設定網頁的樣式 (CSS) */
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            background-color: #FFF8F0; /* 淺米色背景 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #5D4037; /* 深咖啡色字體 */
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(211, 84, 0, 0.1); /* 暖橘色陰影 */
+            text-align: center;
+            max-width: 350px;
+            border: 2px solid #E67E22; /* 邊框顏色 */
+        }
+
+        h1 {
+            color: #D35400; /* 鐵鏽橘標題 */
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* 關鍵：圖片設定 */
+        .image-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* 讓圖片變圓形 */
+            object-fit: cover;
+            border: 3px solid #F5CBA7;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            background-color: #E67E22;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #D35400;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="image-container">
+            <img src="math-icon.png" alt="數學藝術圖標">
+        </div>
+
+        <h1>歡迎來到數學教室</h1>
+        
+        <p id="quote">數學是上帝用來書寫宇宙的語言。<br>- 伽利略</p>
+
+        <button class="btn" onclick="changeQuote()">按我換一句話</button>
+    </div>
+
+    <script>
+        // 這裡是一點點互動程式 (JavaScript)
+        const quotes = [
+            "數學是上帝用來書寫宇宙的語言。<br>- 伽利略",
+            "幾何無王者之道。<br>- 歐幾里得",
+            "數學之美，在於其邏輯的純粹。<br>- 羅素",
+            "給我一個支點，我可以舉起整個地球。<br>- 阿基米德"
+        ];
+
+        function changeQuote() {
+            const randomIndex = Math.floor(Math.random() * quotes.length);
+            document.getElementById('quote').innerHTML = quotes[randomIndex];
+        }
+    </script>
+</body>
+</html>
